@@ -28,6 +28,7 @@ Pick the folder that matches how you want your Trilium menus to look.
 ## Note
 each attribute of themes is under its own.
 also wait till i get the NOT same as background files together i need time to heal from them hoes
+also more themes on the way
 ---
 
 ### 🌹 Rosewood
