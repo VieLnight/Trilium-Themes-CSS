@@ -25,6 +25,11 @@ Pick the folder that matches how you want your Trilium menus to look.
 7. Go to **Options → Appearance** and select the theme.
 8. Done! 🎉
 
+## Video
+
+https://github.com/user-attachments/assets/a12bc5f0-3a66-457a-a687-9ea645ea0c42
+
+
 ## Note
 each attribute of themes is under its own.
 also wait till i get the NOT same as background files together i need time to heal from them hoes
