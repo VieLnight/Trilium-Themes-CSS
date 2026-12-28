@@ -32,14 +32,23 @@ each attribute of themes is under its own.
 ### 🌹 Rosewood
 #appTheme=rosewood #appThemeBase=next-dark   
 
+<img width="1920" height="1022" alt="image" src="https://github.com/user-attachments/assets/a59c249b-a18e-4e47-ba35-9b19ad831788" />
+
 
 ### 🌊 Cyan Tide
 #appTheme=cyan-tide #appThemeBase=next-dark
+
+<img width="1920" height="1019" alt="image" src="https://github.com/user-attachments/assets/5ac0ca8e-b426-43c7-827f-56a566875926" />
 
 
 ### ☕ Coffee House
 #appTheme=coffee-house #appThemeBase=next-dark
 
+<img width="1920" height="1022" alt="image" src="https://github.com/user-attachments/assets/b0120a16-f085-4328-be71-858aded6e32f" />
+
 
 ### 🌿 Forest Sage
 #appTheme=forest-sage #appThemeBase=next-dark
+
+<img width="1920" height="1021" alt="image" src="https://github.com/user-attachments/assets/46040360-6b57-44c4-9698-65da12abb288" />
+
