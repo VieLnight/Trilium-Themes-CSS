@@ -16,11 +16,14 @@ Pick the folder that matches how you want your Trilium menus to look.
 
 ### Steps (all themes)
 
-1. Create a new **CSS Code** note in Trilium (`ALT + A` → type `css` → Enter)
-2. Paste the theme's CSS file into the note
-3. Add the theme's attributes (shown below) to that note
-4. Go to **Options → Appearance** and select the theme name
-5. Done! 🎉
+1. Create a new folder called "Themes".
+2. I want you to press the (+) icon next to the folder "Themes"
+3. Name the file whatever fetish you into.
+4. ight then go to (Code) then select (CSS), the looks of it will change just like it did on the video.
+5. Paste daddy's theme CSS file into the note
+6. Add the theme's attributes each theme has its own.
+7. Go to **Options → Appearance** and select the theme.
+8. Done! 🎉
 
 ---
 
@@ -28,9 +31,8 @@ Pick the folder that matches how you want your Trilium menus to look.
 
 > Deep warm plum-brown backgrounds · soft rose headings · muted coral links · warm cream text
 
-```css
-#appTheme=rosewood
-#appThemeBase=next-dark   
+```attributes
+#appTheme=rosewood #appThemeBase=next-dark   
 
 🌊 Cyan Tide
 
