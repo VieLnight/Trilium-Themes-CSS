@@ -12,13 +12,25 @@ Right now there are two folders to choose from:
 
 Pick the folder that matches how you want your Trilium menus to look.
 
-GUIDE ON HOW TO APPLY
+## 📖 How to Apply
 
-🌹 Rosewood
+### Steps (all themes)
 
-Here's Rosewood (rosewood.css): deep warm plum-brown backgrounds with soft rose headings, muted coral links and warm cream text. The menus are darker than the background, dimmed and without lines, like your earlier themes.
+1. Create a new **CSS Code** note in Trilium (`ALT + A` → type `css` → Enter)
+2. Paste the theme's CSS file into the note
+3. Add the theme's attributes (shown below) to that note
+4. Go to **Options → Appearance** and select the theme name
+5. Done! 🎉
 
-Add it as a new CSS code note with (OR ALT+A) #appTheme=rosewood #appThemeBase=next-dark, then pick rosewood under Options → Appearance.
+---
+
+### 🌹 Rosewood
+
+> Deep warm plum-brown backgrounds · soft rose headings · muted coral links · warm cream text
+
+```css
+#appTheme=rosewood
+#appThemeBase=next-dark   
 
 🌊 Cyan Tide
 
