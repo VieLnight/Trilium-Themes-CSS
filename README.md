@@ -1,6 +1,13 @@
-# Trilium-Themes-CSS
-These are custom made CSS themes for Trilium note taking app.
+# 🎨 Trilium-Themes-CSS
 
-Read the folders above in the code find the one you want, for now I have two folders, one is labeled "Menus Same As Background Color" and the other one "Menus NOT Same As Background Color"
-The "Menus Same As Background Color" means that menus color inside Trilium is the same color as the background color but a bit brighter, for someone that wants to tell apart this might not be for you.
-The "Menus NOT Same As Background Color" means that menus color inside Trilium is NOT the same as the background color and menus are brighter but same color as the background.
+Custom-made CSS themes for the <b>Trilium</b> note-taking app.
+
+Browse the folders above, pick the one that fits your style, and apply it. (Guide is down below)
+Right now there are two folders to choose from:
+
+| Folder | What it means |
+|---|---|
+| 🎨 <b>Menus Same As Background Color</b> | Menu colors match the background color (just a bit brighter). If you like your menus to blend in, this is for you. But if you want to tell apart this is not for you |
+| 🎨 <b>Menus NOT Same As Background Color</b> | Menu colors are <b>not</b> the same as the background, menus stand out with their own brighter, distinct color. |
+
+Pick the folder that matches how you want your Trilium menus to look.
