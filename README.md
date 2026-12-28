@@ -25,29 +25,21 @@ Pick the folder that matches how you want your Trilium menus to look.
 7. Go to **Options → Appearance** and select the theme.
 8. Done! 🎉
 
+## Note
+each attribute of themes is under its own.
 ---
 
 ### 🌹 Rosewood
-
-> Deep warm plum-brown backgrounds · soft rose headings · muted coral links · warm cream text
-
-```attributes
 #appTheme=rosewood #appThemeBase=next-dark   
 
-🌊 Cyan Tide
 
-Here's Cyan Tide (cyan-tide.css): cool deep teal-slate backgrounds with soft aqua headings, pale sky-blue links and light misty text. The menus are darker than the background, dimmed and without lines, like your earlier themes.
+### 🌊 Cyan Tide
+#appTheme=cyan-tide #appThemeBase=next-dark
 
-Add it as a new CSS code note with (OR ALT+A) #appTheme=cyan-tide #appThemeBase=next-dark, then pick cyan-tide under Options → Appearance.
 
-☕ Coffee House
+### ☕ Coffee House
+#appTheme=coffee-house #appThemeBase=next-dark
 
-Here's Coffee House (coffee-house.css): rich warm espresso-brown backgrounds with soft caramel headings, muted amber links and soft parchment text. The menus are darker than the background, dimmed and without lines, like your earlier themes.
 
-Add it as a new CSS code (OR ALT+A) note with #appTheme=coffee-house #appThemeBase=next-dark, then pick coffee-house under Options → Appearance.
-
-🌿 Forest Sage
-
-Here's Forest Sage (forest-sage.css): deep muted forest-green backgrounds with soft sage headings, warm olive-gold links and pale eucalyptus text. The menus are darker than the background, dimmed and without lines, like your earlier themes.
-
-Add it as a new CSS code note with (OR ALT+A) #appTheme=forest-sage #appThemeBase=next-dark, then pick forest-sage under Options → Appearance.
+### 🌿 Forest Sage
+#appTheme=forest-sage #appThemeBase=next-dark
